@@ -1,0 +1,24 @@
+html,body{
+margin:0;
+overflow:hidden;
+background:#000;
+}
+canvas{
+display:block;
+width:100vw;
+height:100vh;
+}
+.petal{
+position:fixed;
+top:-30px;
+background:#ffc4dc;
+width:16px;
+height:16px;
+border-radius:60% 40% 60% 40%;
+opacity:.9;
+animation:fall linear forwards;
+}
+@keyframes fall{
+from{transform:translateY(-30px) rotate(0deg);}
+to{transform:translateY(110vh) translateX(80px) rotate(720deg);}
+}
